@@ -1,0 +1,150 @@
+
+.movie-details-page {
+  min-height: 100vh;
+  background: var(--background);
+}
+
+.details-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 5%;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.details-navbar h2 {
+  color: var(--primary);
+}
+
+.details-navbar div {
+  display: flex;
+  gap: 12px;
+}
+
+.details-navbar button,
+.movie-info button,
+.show-card button,
+.movie-details-page > button {
+  padding: 11px 16px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.movie-details-content {
+  padding: 40px 5%;
+}
+
+.movie-information {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 30px;
+  align-items: center;
+  padding: 25px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.movie-details-banner {
+  min-height: 250px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: var(--surface-light);
+  color: var(--primary);
+  font-size: 26px;
+  font-weight: bold;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.movie-info h1 {
+  margin-bottom: 20px;
+  font-size: 32px;
+}
+
+.movie-info p {
+  margin-bottom: 12px;
+}
+
+.movie-info strong {
+  color: white;
+}
+
+.movie-description {
+  margin-top: 20px;
+}
+
+.available-shows {
+  margin-top: 40px;
+}
+
+.available-shows > h2 {
+  margin-bottom: 20px;
+}
+
+.show-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.show-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 22px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.show-card h3 {
+  margin-bottom: 12px;
+}
+
+.show-card p {
+  margin-bottom: 7px;
+  font-size: 14px;
+}
+
+.show-card button {
+  white-space: nowrap;
+}
+
+.no-shows {
+  padding: 35px;
+  text-align: center;
+  background: var(--surface);
+  border-radius: 10px;
+}
+
+.no-shows h3 {
+  margin-bottom: 10px;
+}
+
+@media (max-width: 750px) {
+  .movie-information {
+    grid-template-columns: 1fr;
+  }
+
+  .show-list {
+    grid-template-columns: 1fr;
+  }
+
+  .show-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .details-navbar {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+}

@@ -1,0 +1,264 @@
+
+.seat-page {
+  min-height: 100vh;
+  background: var(--background);
+}
+
+.seat-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 5%;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.seat-navbar h2 {
+  color: var(--primary);
+}
+
+.seat-navbar div {
+  display: flex;
+  gap: 12px;
+}
+
+.seat-navbar button {
+  padding: 11px 16px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.seat-content {
+  padding: 35px 5%;
+}
+
+.seat-back-button {
+  padding: 10px 15px;
+  margin-bottom: 25px;
+  background: var(--surface-light);
+  color: white;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.seat-content > h1 {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.seat-subtitle {
+  margin-bottom: 25px;
+}
+
+.seat-movie-info {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 15px;
+  padding: 20px;
+  margin-bottom: 30px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.seat-movie-info span,
+.seat-summary span {
+  display: block;
+  color: var(--text-secondary);
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.seat-movie-info h3 {
+  color: var(--primary);
+  font-size: 16px;
+}
+
+.seat-legend {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin: 30px 0;
+}
+
+.seat-legend div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.legend-box {
+  width: 18px;
+  height: 18px;
+  display: inline-block;
+  border-radius: 4px;
+}
+
+.legend-box.available {
+  background: #343443;
+  border: 1px solid #777;
+}
+
+.legend-box.selected {
+  background: var(--success);
+}
+
+.legend-box.booked {
+  background: var(--danger);
+}
+
+.cinema-screen {
+  max-width: 600px;
+  margin: 35px auto;
+  text-align: center;
+}
+
+.screen-shape {
+  height: 12px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    #d1d5db,
+    transparent
+  );
+  border-radius: 50%;
+  box-shadow: 0 5px 18px rgba(255, 255, 255, 0.2);
+}
+
+.cinema-screen p {
+  margin-top: 15px;
+  font-size: 12px;
+  letter-spacing: 4px;
+}
+
+.seat-layout {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(32px, 1fr));
+  gap: 12px;
+  max-width: 750px;
+  margin: 35px auto;
+  padding: 25px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.seat-button {
+  min-height: 42px;
+  border: 1px solid #777;
+  border-radius: 7px 7px 3px 3px;
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.seat-button.available {
+  background: #343443;
+}
+
+.seat-button.available:hover {
+  border-color: var(--success);
+  transform: translateY(-3px);
+}
+
+.seat-button.selected {
+  background: var(--success);
+  border-color: var(--success);
+}
+
+.seat-button.booked {
+  background: var(--danger);
+  border-color: var(--danger);
+  cursor: not-allowed;
+  opacity: 0.75;
+}
+
+.seat-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 22px;
+  margin-top: 35px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.seat-summary h3 {
+  font-size: 15px;
+}
+
+.seat-summary h2 {
+  color: var(--primary);
+}
+
+.seat-summary button {
+  padding: 13px 30px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.seat-summary button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.seat-summary button:not(:disabled):hover,
+.seat-navbar button:hover {
+  background: var(--primary-dark);
+}
+
+.no-seats {
+  padding: 40px 20px;
+  text-align: center;
+  background: var(--surface);
+  border-radius: 10px;
+}
+
+@media (max-width: 900px) {
+  .seat-movie-info {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .seat-layout {
+    grid-template-columns: repeat(8, minmax(28px, 1fr));
+    gap: 8px;
+  }
+}
+
+@media (max-width: 600px) {
+  .seat-movie-info {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .seat-layout {
+    grid-template-columns: repeat(5, minmax(28px, 1fr));
+    gap: 7px;
+    padding: 15px;
+  }
+
+  .seat-button {
+    min-height: 36px;
+    font-size: 10px;
+  }
+
+  .seat-summary {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .seat-summary button {
+    width: 100%;
+  }
+}

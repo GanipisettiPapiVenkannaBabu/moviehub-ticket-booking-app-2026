@@ -1,0 +1,306 @@
+
+.notification-management {
+  min-height: 100vh;
+  padding: 30px;
+  background: var(--background);
+  color: var(--text-primary);
+}
+
+/* Header */
+
+.notification-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.notification-header h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.notification-header p {
+  color: var(--text-secondary);
+}
+
+.notification-back-button {
+  background: var(--primary);
+  color: white;
+  padding: 11px 18px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+/* Four Admin Menu Buttons */
+
+.notification-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.notification-controls > button {
+  border: none;
+  border-radius: 7px;
+  padding: 12px 20px;
+  background: var(--primary);
+  color: white;
+  font-weight: 600;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.notification-controls > button:hover {
+  background: var(--primary-dark);
+}
+
+/* Main Section Panel */
+
+.notification-panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 25px;
+  margin-bottom: 25px;
+}
+
+.notification-panel h2 {
+  font-size: 22px;
+  margin-bottom: 22px;
+}
+
+/* Form */
+
+.notification-panel form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  max-width: 650px;
+}
+
+.notification-panel .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.notification-panel label {
+  color: var(--text-primary);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.notification-panel input,
+.notification-panel select,
+.notification-panel textarea {
+  width: 100%;
+  padding: 12px;
+  background: var(--surface-light);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  outline: none;
+}
+
+.notification-panel input:focus,
+.notification-panel select:focus,
+.notification-panel textarea:focus {
+  border-color: var(--primary);
+}
+
+.notification-panel textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.notification-panel select option {
+  background: var(--surface);
+  color: white;
+}
+
+.notification-panel form button,
+.notification-panel > button {
+  width: fit-content;
+  border: none;
+  border-radius: 6px;
+  padding: 11px 20px;
+  background: var(--primary);
+  color: white;
+  font-weight: 600;
+}
+
+.notification-panel form button:hover,
+.notification-panel > button:hover {
+  background: var(--primary-dark);
+}
+
+/* Summary Cards */
+
+.notification-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.notification-summary-card {
+  background: var(--surface-light);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 22px;
+}
+
+.notification-summary-card h3 {
+  color: var(--text-secondary);
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.notification-summary-card p {
+  color: var(--primary);
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* Read and Unread Filters */
+
+.notification-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.notification-filters button {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 10px 17px;
+  background: var(--surface-light);
+  color: var(--text-secondary);
+}
+
+.notification-filters button.active-filter {
+  background: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
+
+.notification-filters button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Notification List */
+
+.notification-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.notification-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 22px;
+  background: var(--surface-light);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.notification-card.unread {
+  border-left: 4px solid var(--primary);
+}
+
+.notification-card.read {
+  opacity: 0.8;
+}
+
+.notification-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.notification-content h3 {
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+.notification-content p {
+  margin-bottom: 10px;
+  overflow-wrap: anywhere;
+}
+
+/* Notification Buttons */
+
+.notification-card button {
+  border: none;
+  border-radius: 5px;
+  padding: 9px 13px;
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.notification-card button:not(.delete-notification-button) {
+  background: #2563eb;
+}
+
+.notification-card .delete-notification-button {
+  background: var(--danger);
+}
+
+.notification-card button:hover {
+  opacity: 0.85;
+}
+
+/* Empty State */
+
+.notification-empty {
+  padding: 50px 20px;
+  text-align: center;
+  background: var(--surface-light);
+  border-radius: 10px;
+}
+
+.notification-empty h3 {
+  margin-bottom: 10px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 700px) {
+  .notification-management {
+    padding: 18px;
+  }
+
+  .notification-header,
+  .notification-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .notification-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .notification-controls {
+    flex-direction: column;
+  }
+
+  .notification-controls > button {
+    width: 100%;
+  }
+
+  .notification-panel {
+    padding: 18px;
+  }
+
+  .notification-card {
+    padding: 16px;
+  }
+}

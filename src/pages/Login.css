@@ -1,0 +1,127 @@
+
+/* Login Page */
+.login-container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: #101018;
+}
+
+/* Login Card */
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 40px 35px;
+  background: #1c1c27;
+  border: 1px solid #343443;
+  border-radius: 14px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.4);
+}
+
+/* Heading */
+.login-card h1 {
+  text-align: center;
+  color: #f84464;
+  font-size: 34px;
+  margin-bottom: 8px;
+}
+
+.login-card h2 {
+  text-align: center;
+  color: #ffffff;
+  font-size: 24px;
+  margin-bottom: 30px;
+}
+
+/* Form */
+.login-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.login-card label {
+  display: block;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+/* Input Fields */
+.login-card input {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #454554;
+  border-radius: 7px;
+  background: #262633;
+  color: #ffffff;
+  outline: none;
+  font-size: 15px;
+}
+
+.login-card input::placeholder {
+  color: #9999a8;
+}
+
+.login-card input:focus {
+  border-color: #f84464;
+  box-shadow: 0 0 0 2px rgba(248, 68, 100, 0.15);
+}
+
+/* Login Button */
+.login-card button {
+  width: 100%;
+  padding: 13px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 7px;
+  background: #f84464;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.login-card button:hover {
+  background: #d92d50;
+}
+
+/* Error Message */
+.login-error {
+  color: #ff6b6b;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+/* Registration Link */
+.login-note {
+  margin-top: 24px;
+  text-align: center;
+  font-size: 14px;
+  color: #b8b8c7;
+}
+
+.login-note a {
+  color: #f84464;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.login-note a:hover {
+  text-decoration: underline;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  .login-card {
+    padding: 30px 22px;
+  }
+
+  .login-card h1 {
+    font-size: 29px;
+  }
+}

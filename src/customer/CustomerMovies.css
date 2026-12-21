@@ -1,0 +1,151 @@
+
+.customer-movies-page {
+  min-height: 100vh;
+  background: var(--background);
+}
+
+.movies-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 5%;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.movies-navbar h2 {
+  color: var(--primary);
+}
+
+.movies-nav-links {
+  display: flex;
+  gap: 12px;
+}
+
+.movies-nav-links button {
+  padding: 10px 16px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
+
+.movies-content {
+  padding: 40px 5%;
+}
+
+.movies-heading {
+  margin-bottom: 25px;
+}
+
+.movies-heading h1 {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.movie-search {
+  margin-bottom: 30px;
+}
+
+.movie-search input {
+  width: 100%;
+  max-width: 550px;
+  padding: 14px;
+  color: white;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  outline: none;
+}
+
+.movie-search input:focus {
+  border-color: var(--primary);
+}
+
+.customer-movie-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.customer-movie-card {
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.movie-card-banner {
+  height: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--surface-light);
+  color: var(--primary);
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.movie-card-details {
+  padding: 22px;
+}
+
+.movie-card-details h2 {
+  margin-bottom: 15px;
+}
+
+.movie-card-details p {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.movie-card-details strong {
+  color: white;
+}
+
+.movie-card-details button {
+  width: 100%;
+  margin-top: 18px;
+  padding: 12px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.movie-card-details button:hover,
+.movies-nav-links button:hover {
+  background: var(--primary-dark);
+}
+
+.no-movies {
+  padding: 50px 20px;
+  text-align: center;
+  background: var(--surface);
+  border-radius: 10px;
+}
+
+.no-movies h2 {
+  margin-bottom: 10px;
+}
+
+@media (max-width: 900px) {
+  .customer-movie-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .customer-movie-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .movies-content {
+    padding: 25px 5%;
+  }
+
+  .movies-heading h1 {
+    font-size: 25px;
+  }
+}

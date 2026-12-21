@@ -1,0 +1,92 @@
+
+.home-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #101018;
+  color: #ffffff;
+}
+
+.home-header {
+  text-align: center;
+  padding: 35px 20px;
+  background: #1c1c27;
+  border-bottom: 1px solid #343443;
+}
+
+.home-header h1 {
+  color: #f84464;
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+.home-content {
+  width: 100%;
+  max-width: 750px;
+  margin: auto;
+  padding: 60px 20px;
+  text-align: center;
+  flex: 1;
+}
+
+.home-content h2 {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.home-content > p {
+  color: #b8b8c7;
+}
+
+.home-dashboard-options {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.home-option-card {
+  width: 100%;
+  max-width: 530px;
+  background: #1c1c27;
+  border: 1px solid #343443;
+  border-radius: 12px;
+  padding: 35px 25px;
+}
+
+.home-option-card h3 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.home-option-card p {
+  margin-bottom: 25px;
+  color: #b8b8c7;
+}
+
+.home-option-button {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  border-radius: 6px;
+  font-weight: bold;
+  background: #f84464;
+  color: white;
+  transition: 0.3s;
+}
+
+.home-option-button:hover {
+  background: #d92d50;
+}
+
+.home-footer {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #343443;
+  background: #1c1c27;
+}
+
+@media (max-width: 650px) {
+  .home-content {
+    padding: 35px 15px;
+  }
+}

@@ -1,0 +1,160 @@
+
+.show-page {
+  min-height: 100vh;
+  background: var(--background);
+}
+
+.show-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 5%;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.show-navbar h2 {
+  color: var(--primary);
+}
+
+.show-navbar div {
+  display: flex;
+  gap: 12px;
+}
+
+.show-navbar button,
+.show-card button {
+  padding: 11px 16px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.show-content {
+  padding: 40px 5%;
+}
+
+.show-back-button {
+  padding: 10px 15px;
+  margin-bottom: 25px;
+  background: var(--surface-light);
+  color: white;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.show-content > h1 {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.show-subtitle {
+  margin-bottom: 25px;
+}
+
+.show-selection-info {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 22px;
+  margin-bottom: 30px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.show-selection-info span {
+  display: block;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.show-selection-info h3 {
+  color: var(--primary);
+}
+
+.show-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.show-card {
+  padding: 25px;
+  text-align: center;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.show-card-icon {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.show-card h2 {
+  margin-bottom: 15px;
+}
+
+.show-time {
+  display: inline-block;
+  padding: 10px 20px;
+  margin-bottom: 18px;
+  background: var(--surface-light);
+  color: var(--primary);
+  border-radius: 8px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.show-card p {
+  margin-bottom: 15px;
+}
+
+.show-card strong {
+  color: white;
+}
+
+.show-status {
+  color: var(--success);
+}
+
+.show-card button {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.show-card button:hover,
+.show-navbar button:hover {
+  background: var(--primary-dark);
+}
+
+.no-shows {
+  padding: 40px 20px;
+  text-align: center;
+  background: var(--surface);
+  border-radius: 10px;
+}
+
+.no-shows h2 {
+  margin-bottom: 10px;
+}
+
+@media (max-width: 900px) {
+  .show-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .show-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .show-selection-info {
+    grid-template-columns: 1fr;
+  }
+}

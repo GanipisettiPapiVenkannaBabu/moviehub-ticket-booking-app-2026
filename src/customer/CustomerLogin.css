@@ -1,0 +1,150 @@
+
+.customer-login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  background: var(--background);
+}
+
+.customer-login-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 35px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+}
+
+.customer-login-card > h1 {
+  color: var(--primary);
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.login-subtitle {
+  text-align: center;
+  font-size: 14px;
+  margin-bottom: 28px;
+}
+
+.login-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.login-tabs button {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid var(--border);
+  background: var(--surface-light);
+  color: white;
+  border-radius: 6px;
+}
+
+.login-tabs button.active {
+  background: var(--primary);
+  border-color: var(--primary);
+}
+
+.customer-login-card h2 {
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+.customer-login-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.customer-login-card label {
+  color: var(--text-secondary);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.customer-login-card input {
+  width: 100%;
+  padding: 13px;
+  color: white;
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  outline: none;
+}
+
+.customer-login-card input:focus {
+  border-color: var(--primary);
+}
+
+.login-submit,
+.login-success button {
+  width: 100%;
+  padding: 13px;
+  margin-top: 10px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.login-submit:hover,
+.login-success button:hover {
+  background: var(--primary-dark);
+}
+
+.back-button {
+  padding: 10px;
+  background: transparent;
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.login-message {
+  margin-top: 18px;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.login-message.success {
+  color: #86efac;
+  background: rgba(34, 197, 94, 0.12);
+}
+
+.login-message.error {
+  color: #fca5a5;
+  background: rgba(239, 68, 68, 0.12);
+}
+
+.login-success {
+  text-align: center;
+}
+
+.login-success h2 {
+  color: var(--success);
+}
+
+.login-success p {
+  margin: 10px 0;
+}
+
+.success-text {
+  color: var(--success);
+  margin: 20px 0 !important;
+}
+
+@media (max-width: 480px) {
+  .customer-login-card {
+    padding: 25px 20px;
+  }
+}

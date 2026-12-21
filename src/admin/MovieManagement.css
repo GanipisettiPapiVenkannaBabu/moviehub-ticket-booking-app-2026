@@ -1,0 +1,153 @@
+
+.movie-management {
+  min-height: 100vh;
+  background: var(--background);
+  color: white;
+}
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 7%;
+  background: var(--surface);
+}
+
+.admin-header h1 {
+  font-size: 24px;
+}
+
+.admin-header a {
+  color: var(--primary);
+}
+
+.admin-content {
+  width: 86%;
+  max-width: 1200px;
+  margin: 40px auto;
+}
+
+.admin-content > h2 {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.admin-description {
+  margin-bottom: 30px;
+}
+
+.movie-form-section,
+.movie-table-section {
+  background: var(--surface);
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.movie-form-section h3,
+.movie-table-section h3 {
+  margin-bottom: 20px;
+}
+
+.movie-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  color: var(--text-secondary);
+}
+
+.form-group input {
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--background);
+  color: white;
+  outline: none;
+}
+
+.form-group input:focus {
+  border-color: var(--primary);
+}
+
+.form-actions {
+  display: flex;
+  gap: 12px;
+  align-items: end;
+}
+
+.save-movie-btn,
+.cancel-btn,
+.edit-btn,
+.delete-btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}
+
+.save-movie-btn {
+  background: var(--primary);
+}
+
+.cancel-btn {
+  background: #555568;
+}
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.movie-table-section table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 650px;
+}
+
+.movie-table-section th,
+.movie-table-section td {
+  padding: 14px 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+.movie-table-section th {
+  color: var(--primary);
+}
+
+.table-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.edit-btn {
+  background: #2563eb;
+}
+
+.delete-btn {
+  background: #dc2626;
+}
+
+@media (max-width: 700px) {
+  .movie-form {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-content {
+    width: 92%;
+  }
+
+  .admin-header {
+    padding: 18px 4%;
+  }
+}

@@ -1,0 +1,110 @@
+
+.screen-management {
+  min-height: 100vh;
+  background: var(--background);
+  color: white;
+}
+
+.screen-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 7%;
+  background: var(--surface);
+}
+
+.screen-header a {
+  color: var(--primary);
+}
+
+.screen-content {
+  width: 86%;
+  max-width: 1200px;
+  margin: 40px auto;
+}
+
+.screen-content h2 {
+  margin-bottom: 10px;
+}
+
+.screen-form-section,
+.screen-table-section {
+  background: var(--surface);
+  padding: 25px;
+  border-radius: 10px;
+  margin-top: 25px;
+}
+
+.screen-form-section h3,
+.screen-table-section h3 {
+  margin-bottom: 20px;
+}
+
+.screen-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.screen-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.screen-form input,
+.screen-form select {
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--background);
+  color: white;
+}
+
+.screen-actions {
+  display: flex;
+  align-items: end;
+  gap: 10px;
+}
+
+.screen-actions button,
+.screen-table-section button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  background: var(--primary);
+  color: white;
+  cursor: pointer;
+  margin-right: 6px;
+}
+
+.screen-table-section table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+}
+
+.screen-table-section th,
+.screen-table-section td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+.screen-table-section th {
+  color: var(--primary);
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+@media (max-width: 700px) {
+  .screen-form {
+    grid-template-columns: 1fr;
+  }
+
+  .screen-content {
+    width: 92%;
+  }
+}

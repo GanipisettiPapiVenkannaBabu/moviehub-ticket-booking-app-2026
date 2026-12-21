@@ -1,0 +1,132 @@
+
+.theatre-page {
+  min-height: 100vh;
+  background: var(--background);
+}
+
+.theatre-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 5%;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.theatre-navbar h2 {
+  color: var(--primary);
+}
+
+.theatre-navbar div {
+  display: flex;
+  gap: 12px;
+}
+
+.theatre-navbar button,
+.theatre-card button {
+  padding: 11px 16px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.theatre-content {
+  padding: 40px 5%;
+}
+
+.theatre-content > h1 {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.theatre-subtitle {
+  margin-bottom: 25px;
+}
+
+.selected-movie-info {
+  padding: 20px;
+  margin-bottom: 30px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.selected-movie-info h2 {
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+.theatre-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.theatre-card {
+  display: flex;
+  gap: 20px;
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.theatre-card-icon {
+  min-width: 75px;
+  height: 75px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--surface-light);
+  border-radius: 10px;
+  font-size: 35px;
+}
+
+.theatre-card-details {
+  flex: 1;
+}
+
+.theatre-card-details h2 {
+  margin-bottom: 12px;
+}
+
+.theatre-card-details p {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.theatre-card-details strong {
+  color: white;
+}
+
+.theatre-card button {
+  margin-top: 12px;
+}
+
+.theatre-card button:hover,
+.theatre-navbar button:hover {
+  background: var(--primary-dark);
+}
+
+.no-theatres {
+  padding: 40px 20px;
+  text-align: center;
+  background: var(--surface);
+  border-radius: 10px;
+}
+
+.no-theatres h2 {
+  margin-bottom: 10px;
+}
+
+@media (max-width: 750px) {
+  .theatre-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .theatre-card {
+    flex-direction: column;
+  }
+}

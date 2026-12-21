@@ -1,0 +1,163 @@
+
+.theatre-management {
+  min-height: 100vh;
+  background: var(--background);
+  color: white;
+}
+
+.theatre-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 7%;
+  background: var(--surface);
+}
+
+.theatre-header a {
+  color: var(--primary);
+}
+
+.theatre-content {
+  width: 86%;
+  max-width: 1200px;
+  margin: 40px auto;
+}
+
+.theatre-content h2 {
+  margin-bottom: 10px;
+}
+
+.theatre-form-section,
+.theatre-table-section {
+  background: var(--surface);
+  padding: 25px;
+  border-radius: 10px;
+  margin-top: 25px;
+}
+
+.theatre-form-section h3,
+.theatre-table-section h3 {
+  margin-bottom: 20px;
+}
+
+.theatre-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.theatre-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.theatre-form input {
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--background);
+  color: white;
+}
+
+.theatre-actions {
+  display: flex;
+  gap: 10px;
+  align-items: end;
+}
+
+.theatre-actions button,
+.theatre-table-section button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  background: var(--primary);
+  color: white;
+  cursor: pointer;
+  margin-right: 6px;
+}
+
+.theatre-table-section table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+}
+
+.theatre-table-section th,
+.theatre-table-section td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+.theatre-table-section th {
+  color: var(--primary);
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+@media (max-width: 700px) {
+  .theatre-form {
+    grid-template-columns: 1fr;
+  }
+
+  .theatre-content {
+    width: 92%;
+  }
+}
+
+
+.theatre-menu {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.theatre-menu button {
+  padding: 15px;
+  background: #f84464;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.theatre-menu button:hover {
+  background: #d92d50;
+}
+
+.theatre-action-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  margin: 10px 0;
+  background: #262633;
+  border: 1px solid #343443;
+  border-radius: 8px;
+}
+
+.delete-theatre-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 5px;
+}
+
+@media (max-width: 700px) {
+  .theatre-menu {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 450px) {
+  .theatre-menu {
+    grid-template-columns: 1fr;
+  }
+}

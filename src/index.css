@@ -1,0 +1,129 @@
+
+/* ==============================
+   MOVIE TICKET BOOKING SYSTEM
+   GLOBAL CSS
+============================== */
+
+/* Global color variables */
+:root {
+  --primary: #f84464;
+  --primary-dark: #d92d50;
+
+  --background: #101018;
+  --surface: #1c1c27;
+  --surface-light: #262633;
+
+  --text-primary: #ffffff;
+  --text-secondary: #b8b8c7;
+
+  --border: #343443;
+
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+
+  --font-main: Arial, Helvetica, sans-serif;
+
+  font-family: var(--font-main);
+  color: var(--text-primary);
+  background: var(--background);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Reset default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: var(--font-main);
+  background: var(--background);
+  color: var(--text-primary);
+}
+
+/* Root application */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Heading styles */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+/* Paragraph styles */
+p {
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* Link styles */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Button styles */
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* Input styles */
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: 15px;
+}
+
+/* Image styles */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Selection color */
+::selection {
+  background: var(--primary);
+  color: white;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #484858;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}

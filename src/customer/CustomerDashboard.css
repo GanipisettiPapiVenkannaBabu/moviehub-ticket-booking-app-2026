@@ -1,0 +1,97 @@
+
+.customer-dashboard {
+  min-height: 100vh;
+  background: var(--background);
+}
+
+.customer-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 5%;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.customer-navbar h2 {
+  color: var(--primary);
+}
+
+.customer-nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.customer-nav-right span {
+  color: white;
+}
+
+.customer-nav-right button,
+.customer-card button {
+  padding: 11px 18px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.customer-dashboard-content {
+  padding: 45px 5%;
+}
+
+.customer-welcome {
+  margin-bottom: 35px;
+}
+
+.customer-welcome h1 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.customer-welcome p {
+  font-size: 16px;
+}
+
+.customer-dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.customer-card {
+  padding: 28px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.customer-card h2 {
+  margin-bottom: 12px;
+  color: white;
+}
+
+.customer-card p {
+  min-height: 55px;
+  margin-bottom: 20px;
+}
+
+.customer-card button:hover,
+.customer-nav-right button:hover {
+  background: var(--primary-dark);
+}
+
+@media (max-width: 768px) {
+  .customer-dashboard-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .customer-navbar {
+    padding: 18px 5%;
+  }
+
+  .customer-dashboard-content {
+    padding: 30px 5%;
+  }
+}
